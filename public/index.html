@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>अनुभव Humanizer AI | Write more naturally</title>
+<meta name="description" content="Rewrite text in a natural voice or review AI-like writing patterns. No account required.">
+<meta name="theme-color" content="#f8f8fb">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#editor">Skip to editor</a>
+<header class="mast"><div class="nav">
+<a class="brand" href="/" aria-label="Anubhav Humanizer AI home"><img src="/mark.svg" width="38" height="38" alt=""><span><strong lang="hi">अनुभव</strong><small>HUMANIZER AI</small></span></a>
+<nav aria-label="Tools"><a href="/" data-mode="humanize">AI Humanizer</a><a href="/ai-detector" data-mode="detect">AI Detector</a></nav>
+<span class="no-login"><i></i> No login required</span>
+</div></header>
+<main>
+<section class="hero">
+<div class="eyebrow"><span>✦</span> THE WRITING STUDIO</div>
+<h1 id="title">Make it sound <em>like you.</em></h1>
+<p id="intro">Turn stiff, generic writing into clearer text with a natural voice. Keep your ideas. Lose the awkward phrasing.</p>
+</section>
+<section class="work" id="editor" aria-label="Writing workspace">
+<div class="toolbar">
+<nav aria-label="Switch writing tool" class="switch"><a href="/" data-mode="humanize"><span aria-hidden="true">✦</span> AI Humanizer</a><a href="/ai-detector" data-mode="detect"><span aria-hidden="true">◎</span> AI Detector</a></nav>
+<label class="tone" id="tone-label">Tone <select id="tone"><option value="natural">Natural</option><option value="professional">Professional</option><option value="conversational">Conversational</option></select></label>
+<span id="detector-note" class="tone" hidden>Style signals, not proof</span>
+</div>
+<div class="panels">
+<section class="panel source">
+<div class="panel-head"><label for="input">Your text</label><button type="button" id="clear" class="quiet">Clear</button></div>
+<div class="writing"><textarea id="input" aria-describedby="counts" placeholder="Type or paste your text here…" maxlength="10000" spellcheck="true"></textarea></div>
+<div class="helper"><button type="button" id="sample">Try a sample</button><button type="button" id="paste">Paste</button><button type="button" id="upload">Upload .txt</button><input type="file" id="file" accept=".txt,text/plain" hidden></div>
+<div class="panel-foot"><span id="counts">0 words · 0 / 10,000 characters</span><button type="button" id="run" class="primary" disabled><span aria-hidden="true">✦</span> <span id="run-label">Humanize text</span></button></div>
+</section>
+<section class="panel result">
+<div class="panel-head"><h2 id="result-title">Your rewritten text</h2><button type="button" id="copy" class="quiet" disabled>Copy</button></div>
+<div class="output" id="output"><div class="empty"><span aria-hidden="true">✦</span><strong>Your rewrite will appear here</strong><p>Start with a few lines in the editor.</p></div></div>
+<div class="panel-foot small"><span id="result-note">Same meaning, more natural wording</span></div>
+</section>
+</div>
+</section>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+<p class="privacy">No account or saved history. Text you submit is sent to Google Gemini to process your request.</p>
+<section class="details" aria-label="Good to know"><article><span>01</span><h2>Keep the meaning</h2><p>Rewrite for clarity without deliberately adding claims or changing your point.</p></article><article><span>02</span><h2>Check the signals</h2><p>Review wording and rhythm by sentence. A style score does not establish who wrote something.</p></article><article><span>03</span><h2>Works with Hindi</h2><p>Paste English or Hindi. The rewrite keeps the language you started with.</p></article></section>
+</main>
+<footer><span lang="hi">अनुभव</span> Humanizer AI <span class="footer-dot">·</span> A simple writing workspace.</footer>
+</body>
+</html>
